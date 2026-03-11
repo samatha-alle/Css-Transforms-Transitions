@@ -1,0 +1,85 @@
+.gallery{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.card1{
+   width: 250px;
+   height: 350px;
+   background-image: url(rrr2.avif);
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+   border-radius: 20px;
+   transition: all;
+}
+.card2{
+   width: 250px;
+   height: 350px;
+   background-image: url(mahesh1.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   border-radius: 20px;
+   transition: all;
+}
+.card3{
+   width: 250px;
+   height: 350px;
+   background-image: url(pushpa1.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+   border-radius: 20px;
+   transition: all;
+}
+.card4{
+   width: 250px;
+   height: 350px;
+   background-image: url(prabhas1.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+   border-radius: 20px;
+   transition: all;
+}
+.card5{
+   width: 250px;
+   height: 350px;
+   background-image: url(venky1.avif);
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: center;
+   border-radius: 20px;
+   transition: all ;
+}
+.card1:hover{
+    width: 250px;
+    height: 350px;
+    background-image: url(rrr1.jpg);
+    transform: rotateY(180deg) scaleX(-1);
+}
+.card2:hover{
+    width: 250px;
+    height: 350px;
+    background-image: url(maharshi2.jpg);
+    transform: rotateY(180deg) scaleX(-1);
+}
+.card3:hover{
+    width: 250px;
+    height: 350px;
+    background-image: url(pushpa2.webp);
+    transform: rotateY(180deg) scaleX(-1);
+}
+.card4:hover{
+    width: 250px;
+    height: 350px;
+    background-image: url(prabhas2.avif);
+    transform: rotateY(180deg) scaleX(-1);
+}
+.card5:hover{
+    width: 250px;
+    height: 350px;
+    background-image: url(venky.jpg);
+    transform: rotateY(180deg) scaleX(-1);
+}
